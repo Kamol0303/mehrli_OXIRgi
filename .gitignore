@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+artifacts/*
+!artifacts/.gitkeep
+
+# Environment (secrets — never commit)
+.env
+.env.local
+.env.*.local
+.env.capacitor
+secrets/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Import data & local SQLite DB (can contain user data)
+data/import/
+data/firestore-export/
+server/seed/
+public/assets/aistudio/*.txt
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+
+# Local Python AI/ML runtime & downloaded GGUF model weights (never commit)
+.venv/
+data/models/
+*.gguf
+__pycache__/
+*.pyc
+ai_service/**/__pycache__/
+
+# API env
+api/.env
+api/node_modules/
+api/dist/
+api/uploads/**
+!api/uploads/.gitkeep
+!api/uploads/public/
+!api/uploads/public/.gitkeep
+!api/uploads/private/
+!api/uploads/private/.gitkeep
+
+# Android / Capacitor secrets & local build
+*.keystore
+*.jks
+android/key.properties
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/captures/
+android/.idea/
+*.apk
+*.aab
+!docs/**/*.apk
+android/release.keystore
+
+# iOS / Capacitor local artifacts
+*.ipa
+*.xcarchive
+ios/ExportOptions.plist
+ios/App/Pods/
+ios/App/build/
+ios/App/output/
+ios/DerivedData/
